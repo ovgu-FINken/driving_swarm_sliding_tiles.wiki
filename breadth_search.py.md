@@ -35,4 +35,4 @@ Loop for the tree construction and the subsequent pathfinding. New configuration
 
 **def solve(init_config, target_config, data_config)**
 
-Returns the list of robots moved in each step in order to achieve the target configuration.
+Returns the list and order (starting from the first element) of robots moved in each step in order to achieve the target configuration.
