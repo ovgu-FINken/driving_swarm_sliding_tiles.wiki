@@ -1,6 +1,9 @@
 ## Description:
 
-**Breadth_search** is utilized by calling **solve(init_config, target_config, data_config)**. A breadth-search tree is then built to find the path of the empty field with the least amount of steps in order to achieve the target configuration (**target_config**). The sequence of traversed nodes is then returned.
+**Breadth_search** is utilized by calling **solve(init_config, target_config, data_config)**. A breadth-search pseudo tree is then built to find the path of the empty field with the least amount of steps in order to achieve the target configuration (**target_config**). The sequence of moved robots is being returned.
+The tree consists of a list of nodes on each level. The nodes in the tree are represented by the **TreeNode **objects.
+
+Configurations are stored in a dictionary in order to detect and skip reoccurring configurations thus avoiding loops.
 
 ***
 
