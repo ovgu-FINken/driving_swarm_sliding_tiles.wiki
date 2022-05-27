@@ -7,6 +7,8 @@ The square tiles can change their configuration by swapping one tile with the si
 
 This swapping contiues until a certain order of the tiles is reached. For example, an order of numbers from 1 to 15 on a 4x4 square grid. There are other forms of the puzzle which have an image to be achieved as a goal.
 
+![](https://ae01.alicdn.com/kf/HTB1XTpffpOWBuNjy0Fiq6xFxVXaG/Eight-Sliding-Tiles-IQ-Game-Toys-8-Puzzle-Math-Wooden-Brain-Teaser-Puzzle-Numbers-1-8.jpg)
+
 ## Task
 
 The task is to write an algorithm that solve the Sliding Tiles Puzzle problem with Turtelbots. 
