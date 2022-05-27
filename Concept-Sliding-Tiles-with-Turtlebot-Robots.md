@@ -10,7 +10,7 @@ This swapping contiues until a certain order of the tiles is reached. For exampl
 
 ## Task
 
-The task is to write an algorithm that solve the Sliding Tiles Puzzle problem with Turtelbots. 
+The task is to write an algorithm that solves the Sliding Tiles Puzzle problem for Turtlebots. 
 
 ## Concept 
 
@@ -18,8 +18,10 @@ Our concept based on the classic Sliding Tiles Puzzle with numbers.
 Each Turtlebot is assigned a number. We placed the robots on a square grid.
 The single 'empty field' is simply a cell without a robot.
 We tested the algorithm with robots up to eight.
-The goal is coded in a given endconfiguration that assigned each turtelbot a target position on the cell grid.
+
+The goal is encoded in a given endconfiguration that assigned each turtelbot a target position on the cell grid.
 A randomizer generates random startconfigurations with a different number of robots and modifiable mixing steps. 
+The solving algorithm builds a breadth-search pseudo tree that finds the path with the least amount of steps in order to achieve the endconfiguration.
 
 ## Final testing environment
  
