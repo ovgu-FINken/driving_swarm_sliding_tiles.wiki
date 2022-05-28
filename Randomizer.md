@@ -1,12 +1,17 @@
 ## Description
 
+We define a 'szenario' as a startconfiguration that have to be transformed into an endconfiguration.
+Here a 'startconfiguration' is a constallation of robots placed on nodes resp. cells at the beginning and this startconfiguration is valid if there is way to transform it into an endconfiguration.
+So, an 'endconfiguration' is the constallation where the robots reached their finial position (node or cell). 
+
+To guarantee that a startconfiguration can be transferred to a given endconfiguration, we created randomizer. In a kind of backward procedure, the startconfiguration is produced by loops of swapping steps between a single robot that is adjacent to the 'empty field'.
+
 _randomizer.py_ and _randomizer.ipynb_
 
-These Python files produce a start- and endconfiguaration for five robots on six nodes on a general graph. 
+These Python files produce a start- and endconfiguaration for five robots on six nodes on a graph. 
 Where the 'empty field' is assigned to a node without a robot.
-The graph is build under the condition that each node must have at least two adjacent nodes.
-A startconfiguration is given by a random initial placement of the robots at the nodes.
-The endconfiguration then is produced by loops of swapping steps between a single robot that is adjacent to the 'empty field'. 
+The graph is created under the condition that any node can be adjacent to any node but must have at least two adjacent nodes.
+An endconfiguration is then given by a random initial placement of the robots at the nodes.
 
 Additionally the Jupyter Notebook file includes a Graph Visualization of the randomly generated adjacencies.
 
@@ -14,7 +19,7 @@ Additionally the Jupyter Notebook file includes a Graph Visualization of the ran
 
 _randomizer_square_5robots.ipynb_ and _randomizer_square_8robots.ipynb_
 
-For our test environment, we restricted the graph to a square grid. 
+For our test environment, we restricted the graph to a square grid and we gave a fixed endconfiguration. 
 One test consisted of five robots and the other tried to cope with eight robots.
 We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction for the endconfiguration.
 
