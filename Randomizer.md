@@ -8,7 +8,7 @@ To guarantee that a startconfiguration can be transferred to a given endconfigur
 
 ### 1: _randomizer.py_ and _randomizer.ipynb_
 
-These Python files produce a start- and endconfiguaration for five robots on six nodes on a graph. 
+These files produce a start- and endconfiguaration for five robots on six nodes on a graph. 
 Where the 'empty field' is assigned to a node without a robot.
 The graph is created under the condition that any node can be adjacent to any node but must have at least two adjacent nodes.
 An endconfiguration is then given by a random initial placement of the robots at the nodes.
