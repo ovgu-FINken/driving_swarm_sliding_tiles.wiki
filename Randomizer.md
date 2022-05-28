@@ -6,7 +6,7 @@ So, an 'endconfiguration' is the constallation where the robots reached their fi
 
 To guarantee that a startconfiguration can be transferred to a given endconfiguration, we created randomizer. In a kind of backward procedure, the startconfiguration is produced by loops of swapping steps between a single robot that is adjacent to the 'empty field'.
 
-_randomizer.py_ and _randomizer.ipynb_
+### 1: _randomizer.py_ and _randomizer.ipynb_
 
 These Python files produce a start- and endconfiguaration for five robots on six nodes on a graph. 
 Where the 'empty field' is assigned to a node without a robot.
@@ -17,7 +17,7 @@ Additionally the Jupyter Notebook file includes a Graph Visualization of the ran
 
 ![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/randomizer-graph.png)
 
-_randomizer_square_5robots.ipynb_ and _randomizer_square_8robots.ipynb_
+### 2: _randomizer_square_5robots.ipynb_ and _randomizer_square_8robots.ipynb_
 
 For our test environment, we restricted the graph to a square grid and we gave a fixed endconfiguration. 
 One test consisted of five robots and the other tried to cope with eight robots.
