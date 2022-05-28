@@ -23,5 +23,7 @@ For our test environment, we restricted the graph to a square grid and we gave a
 One test consisted of five robots and the other tried to cope with eight robots.
 We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction for the endconfiguration.
 
+![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/Figure%201.png)
+
 ## Functions
 def randomize_multi_steps(s: object, edge_list: object, nb_list: object)
