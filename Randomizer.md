@@ -1,13 +1,22 @@
-randomizer.py and randomizer.ipynb
 ## Description
-This Python file produces an endconfiguaration for five robots on six nodes on a general graph. 
+
+_randomizer.py_ and _randomizer.ipynb_
+
+These Python files produce a start- and endconfiguaration for five robots on six nodes on a general graph. 
 Where the 'empty field' is assigned to a node without a robot.
-A startconfiguration is given by a random initial placement of the robots at the nodes.
 The graph is build under the condition that each node must have at least two adjacent nodes.
+A startconfiguration is given by a random initial placement of the robots at the nodes.
+The endconfiguration then is produced by loops of swapping steps between a single robot that is adjacent to the 'empty field'. 
 
 Additionally the Jupyter Notebook file includes a Graph Visualization of the randomly generated adjacencies.
 
 ![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/randomizer-graph.png)
+
+_randomizer_square_5robots.ipynb_ and _randomizer_square_8robots.ipynb_
+
+For our test environment, we restricted the graph to a square grid. 
+One test consisted of five robots and the other tried to cope with eight robots.
+We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction for the endconfiguration.
 
 ## Functions
 def randomize_multi_steps(s: object, edge_list: object, nb_list: object)
