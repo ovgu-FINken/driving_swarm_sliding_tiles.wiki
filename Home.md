@@ -1,8 +1,7 @@
 # Concept − Sliding Tiles with TurtleBots
 
 ## How to play Sliding Tiles Puzzle?
-
-![](https://ae01.alicdn.com/kf/HTB1XTpffpOWBuNjy0Fiq6xFxVXaG/Eight-Sliding-Tiles-IQ-Game-Toys-8-Puzzle-Math-Wooden-Brain-Teaser-Puzzle-Numbers-1-8.jpg)
+![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/Eight-Sliding-Tiles-Game.png)
 
 Sliding Tiles Puzzle is a combination game that challenges the player to reach a certain endconfiguaration to a given startconfiguration. 
 
