@@ -30,9 +30,9 @@ _def randomize_multi_steps(s: object, edge_list: object, nb_list: object)_
 
 _def edges(g, edge_list, nodes)_ generates random adjacencies for a more general graph structure
 
-_def place_robots(placement_list, graph)_
+_def place_robots(placement_list, graph)_ generates a random endconfiguration by placing each robot on a field that is not taken yet
 
-_def find_element(element, set_a)_
+_def find_element(element, set_a)_ returns the node to which a robot is assigned 
 
 _def find_element_tuple(element, set_a)_
 
