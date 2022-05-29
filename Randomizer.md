@@ -31,7 +31,7 @@ We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction fo
 **_def edges(g, edge_list, nodes)_** 
 generates random adjacencies for a more general graph structure
 
-**_def place_robots(placement_list, graph)_** 
+**_def place_robots(placement_list, graph)_**
 generates a random endconfiguration by placing each robot on a field that is not taken yet
 
 **_def find_element(element, set_a)_** 
