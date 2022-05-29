@@ -28,7 +28,7 @@ We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction fo
 ## Functions
 **_def randomize_multi_steps(s: object, edge_list: object, nb_list: object)_**
 
-**_def edges(g, edge_list, nodes)_** 
+**_def edges(g, edge_list, nodes)_**
 generates random adjacencies for a more general graph structure
 
 **_def place_robots(placement_list, graph)_**
