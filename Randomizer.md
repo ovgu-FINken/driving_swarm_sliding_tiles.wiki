@@ -26,7 +26,7 @@ We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction fo
 ![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/Figure%201.png)
 
 ## Functions
-**_def randomize_multi_steps(s: object, edge_list: object, nb_list: object, n)_**
+**_def randomize_multi_steps(s: object, edge_list: object, nb_list: object, n)_** and
 **_def randomize_multi_steps(s, edge_list, nb_list,n)_**
 
 This method produces a startconfiguration which is solveable. It takes the endconfiguration where the list of robots is placed on nodes list [n1,n2,n3,n4,n5,n6], the edge list how the nodes are connected with each other, the neighbor list of the 'emtpy field' and n is an optional variable to variate the mixing step size. The function randomly selects a neighbor from the list of adjacent robots with the 'empty field' and then swap them.
@@ -48,4 +48,4 @@ returns the node no. to which a robot is assigned
 
 **_def find_neighbors(set_a, edge_list)_**
 
-takes the list of robots that are assigned to the nodes list [n1,n2,n3,n4,n5,n6] and the list of edges how the nodes are connected with each other, it then searches for the adjacent robots to the 'empty field' and generates a list of those, so those robots are then candidates the 'empty field' can swap
+takes the list of robots that are assigned to the nodes list [n1,n2,n3,n4,n5,n6] and the list of edges how the nodes are connected with each other, it then searches for the adjacent robots to the 'empty field' and generates a list of those, the generated list of robots are then candidates with which the 'empty field' can swap
