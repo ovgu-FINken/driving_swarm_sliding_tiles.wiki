@@ -27,7 +27,7 @@ We assigned A,B,C,D,E resp. A,B,C,D,E,F,G,H to the nodes in reading direction fo
 
 ## Functions
 **_def randomize_multi_steps(s: object, edge_list: object, nb_list: object, n)_** and
-**_def randomize_multi_steps(s, edge_list, nb_list,n)_**
+**_def randomize_multi_steps(s, edge_list, nb_list, n)_**
 
 This method produces a startconfiguration which is solveable. It takes the endconfiguration where the list of robots is placed on nodes list [n1,n2,n3,n4,n5,n6], the edge list how the nodes are connected with each other, the neighbor list of the 'emtpy field' and n is an optional variable to variate the mixing step size. The function randomly selects a neighbor from the list of adjacent robots with the 'empty field' and then swap them.
 
