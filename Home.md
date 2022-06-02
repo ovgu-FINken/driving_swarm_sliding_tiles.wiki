@@ -13,8 +13,9 @@ This swapping contiues until a certain order of the tiles is reached. For exampl
 ## Concept 
 
 The concept based on the classic Sliding Tiles Puzzle with numbers.
-The goal is to find the optimal path to solve the problem.
-Each Turtlebot is assigned a number. We placed the robots on a square grid.
+In order to solve the problem efficiently the goal is to find the optimal path to solve the problem.
+
+Each Turtlebot is assigned a number and placed on a square grid.
 The single 'empty field' is simply a cell without a robot.
 The algorithm was tested with robots up to eight.
 
