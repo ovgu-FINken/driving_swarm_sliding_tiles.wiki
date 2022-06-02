@@ -13,13 +13,12 @@ This swapping contiues until a certain order of the tiles is reached. For exampl
 ## Concept 
 
 The concept based on the classic Sliding Tiles Puzzle with numbers.
-In order to solve the problem efficiently the goal is to find the optimal path to solve the problem.
+The goal is to find the shortest path between start- and endconfiguration. 
 
 Each Turtlebot is assigned a number and placed on a square grid.
 The single 'empty field' is simply a cell without a robot.
 The algorithm was tested with robots up to eight.
 
-The goal is encoded in a given endconfiguration that assigned each turtelbot a target position on the cell grid.
 A randomizer generates random startconfigurations with a different number of robots and modifiable mixing steps. 
 The solving algorithm builds a breadth-search pseudo tree that finds the path with the least amount of steps in order to achieve the endconfiguration.
 
