@@ -1,4 +1,4 @@
-# Deskription:
+# Description
 The goal of the Planner is to create plans with which the robots can drive through the map. A Plan itself consists of a list of nodes which the robot must follow. At any point in time a plan has two points. Either the robot drives to a neighboring node and the plan contains the start and the goal node or it stays where it is and the plan contains its current node as start and goal node. There is always just one robot driving while the others stand still. When a robot reaches its destination, the next one starts driving. They keep on "sliding" until they stand in the endconfiguration.
 
 # Map
