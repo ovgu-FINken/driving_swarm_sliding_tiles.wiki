@@ -1,4 +1,4 @@
-# Concept − Sliding Tiles with TurtleBots
+# Team-/Software project: Implementing the Sliding Tiles Game with Driving Swarm
 
 One research area in the SwarmLab concerns the coordinated movement of many mobile robots. The goal of this project is to implement a navigation behaviour for very crowded spaces. The Sliding Tiles game is an example of such navigation, where all but one of the regions in the environment is occupied by one robot.
 
