@@ -1,5 +1,11 @@
 # Concept − Sliding Tiles with TurtleBots
 
+One research area in the SwarmLab concerns the coordinated movement of many mobile robots. The goal of this project is to implement a navigation behaviour for very crowded spaces. The Sliding Tiles game is an example of such navigation, where all but one of the regions in the environment is occupied by one robot.
+
+Most components of such Multi-Robot navigation are already implemented in the DrivingSwarm framework, the main focus of the project is on solving the moving tiles puzzle for general graphs and adapting the existing navigation to the application. In addition to the implementation, the behaviour should be analysed in experiments with real robots.
+
+In the project, we will use ROS2, the Python programming language, and the Linux command line (bash).
+
 ## How to play Sliding Tiles Puzzle?
 ![](https://github.com/ovgu-FINken/driving_swarm_sliding_tiles/blob/main/wiki_images/Eight-Sliding-Tiles-Game.png)
 
