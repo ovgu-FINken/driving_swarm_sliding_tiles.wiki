@@ -27,8 +27,3 @@ The algorithm was tested with robots up to eight.
 
 A randomizer generates random startconfigurations with a different number of robots and modifiable mixing steps. 
 The solving algorithm builds a breadth-search pseudo tree that finds the path with the least amount of steps in order to achieve the endconfiguration.
-
-## Final testing environment
- 
-We were able to successfully test the algorithm with up to five robots.
-(Video and pictures coming soon)
